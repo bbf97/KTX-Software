@@ -415,8 +415,8 @@ CompareResult compareSFloat32(const char* rawLhs, const char* rawRhs, std::size_
 }
 
 CompareResult compareSFloat16(const char* rawLhs, const char* rawRhs, std::size_t rawSize, float tolerance) {
-    const auto* lhs = reinterpret_cast<const float*>(rawLhs);
-    const auto* rhs = reinterpret_cast<const float*>(rawRhs);
+    const auto* lhs = reinterpret_cast<const uint16_t*>(rawLhs);
+    const auto* rhs = reinterpret_cast<const uint16_t*>(rawRhs);
     const auto element_size = sizeof(uint16_t);
     const auto count = rawSize / element_size;
 
